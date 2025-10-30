@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мероприятия школы</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #a37854;
+      overflow-x: hidden;
+      animation: fadeIn 2s ease-in forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .nav-bar {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: flex;
+      gap: 8px;
+      z-index: 10;
+    }
+
+    .nav-button {
+      background-color: #ffffff;
+      color: #a37854;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .nav-button:hover {
+      background-color: #a37854;
+      color: #ffffff;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      max-width: 900px;
+      margin: 60px auto 40px;
+      text-align: center;
+    }
+
+    .hero img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      display: block;
+    }
+
+    .hero h1 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-size: 48px;
+      text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.6);
+      margin: 0;
+      padding: 0 20px;
+      pointer-events: none;
+    }
+
+    .section {
+      max-width: 900px;
+      margin: 0 auto 60px;
+      padding: 0 20px;
+    }
+
+    .event {
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-bottom: 40px;
+      transition: transform 0.3s ease;
+    }
+
+    .event:hover {
+      transform: translateY(-5px);
+    }
+
+    .event h2 {
+      color: #000000;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    .event p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background-color: #000000;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      font-size: 18px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        margin: 40px auto 30px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .section {
+        padding: 0 15px;
+      }
+
+      .event {
+        padding: 20px;
+        margin-bottom: 30px;
+      }
+
+      .event h2 {
+        font-size: 20px;
+      }
+
+      .event p {
+        font-size: 15px;
+      }
+
+      footer {
+        font-size: 16px;
+        padding: 16px;
+      }
+
+      .nav-bar {
+        flex-direction: column;
+        top: 10px;
+        left: 10px;
+        gap: 8px;
+      }
+
+      .nav-button {
+        font-size: 13px;
+        padding: 6px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav-bar">
+    <a href="main.html" class="nav-button">Главная</a>
+    <a href="teamH.html" class="nav-button">Наша команда</a>
+    <a href="socialH.html" class="nav-button">Социальные сети</a>
+  </div>
+
+  <div class="hero">
+    <img src="7.jpg" alt="Фото мероприятия" />
+    <h1>МЕРОПРИЯТИЯ</h1>
+  </div>
+  <div class="section">
+    <div class="event">
+      <h2>🎄 Новогодняя неделя «Волшебство в стенах школы»</h2>
+      <p>Каждый день недели — это новый шаг в мир праздника, творчества и чудес! Мы подготовили программу, которая поможет всем ученикам и учителям почувствовать атмосферу Нового года, проявить свои таланты и объединиться в дружную команду.</p>
+      <p><strong>🌟 Основные мероприятия недели:</strong><br>
+        🎄 «Ёлка желаний»<br>
+        📅 Ежедневные активности<br>
+        📮 «Почта Деда Мороза»
+      </p>
+    </div>
+
+    <div class="event">
+      <h2>❤️ День Всех Влюбленных</h2>
+      <p>Пришло время самого романтичного праздника в году! Наполните школу атмосферой волшебства, доброты и теплых признаний.💗✨</p>
+      <p>14 февраля мы проводим традиционную акцию "Почта валентинок" — прекрасная возможность сказать важные слова тому, кто вам дорог.🌹</p>
+      <p><strong>Что ждет участников:</strong><br>
+        ▫️ Тайная доставка ваших посланий<br>
+        ▫️ Возможность проявить творческие способности<br>
+        ▫️ Праздничная атмосфера в школе<br>
+        ▫️ Приятные сюрпризы для самых активных участников
+      </p>
+    </div>
+
+    <div class="event">
+      <h2>✈️ Кругосветное путешествие</h2>
+      <p>Отправляемся в кругосветное путешествие, не выходя из школьных стен! 🧳</p>
+      <p>Приготовьтесь к уникальному путешествию, где каждый класс — это отдельная страна со своей историей, культурой и традициями!</p>
+      <p>💃 Яркие творческие выступления, национальные костюмы и традиции, музыка и танцы народов мира</p>
+      <p>✨ Давайте вместе создадим неповторимую атмосферу мирового карнавала!</p>
+    </div>
+
+    <div class="event">
+      <h2>🎙️ Открытый микрофон</h2>
+      <p>Это уникальная творческая площадка, созданная специально для учеников нашей школы. Это не просто конкурс, а настоящий праздник искусства и самовыражения, где царит атмосфера поддержки и дружелюбия.</p>
+      <p>🎬 Здесь каждый может выйти на сцену и продемонстрировать свои способности широкой аудитории. Мы приглашаем вокалистов, чтецов, танцоров, музыкантов, юмористов и всех, кто хочет поделиться своим творчеством.</p>
+      <p>✨ Главная цель — раскрыть творческий потенциал учащихся, дать им сцену для реального выступления и помочь приобрести ценный сценический опыт. Это возможность не только показать свой талант, но и побороть страх публичных выступлений, научиться держаться перед аудиторией и управлять ее вниманием.</p>
+      <p>Конкурс призван объединить разных ребят общей творческой атмосферой, вдохновить на новые свершения и возможно, даже открыть новые имена будущих звезд. Это пространство для экспериментов, где можно опробовать новый номер, получить живую реакцию зала и ценную обратную связь.</p>
+      <p>❗️Важно, что здесь нет строгих жанровых ограничений — главное, чтобы выступление было искренним и шло от сердца. Мы ценим оригинальность, артистизм и смелость.</p>
+      <p>✨ Это твой шанс заявить о себе, вдохновить других и стать частью большого творческого сообщества школы. Приходи и подари зрителям частичку своего таланта!</p>
+    </div>
+  </div>
+
+  <footer>
+    #Дверь в открытое будущее для всех
+  </footer>
+</body>
+</html>

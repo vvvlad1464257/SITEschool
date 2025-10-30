@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>#Социальные сети</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #a37854;
+      font-family: 'Segoe UI', sans-serif;
+      height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .nav-bar {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: flex;
+      gap: 8px;
+      z-index: 10;
+    }
+
+    .nav-button {
+      background-color: #ffffff;
+      color: #a37854;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .nav-button:hover {
+      background-color: #a37854;
+      color: #ffffff;
+    }
+
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 2s ease-in forwards;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }
+
+    .profile-photo {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      margin-bottom: 20px;
+    }
+
+    .title {
+      color: #000000;
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .telegram-button {
+      display: inline-block;
+      background-color: #000000;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      margin-bottom: 20px;
+    }
+
+    .telegram-button:hover {
+      background-color: #5c3c28;
+    }
+
+    .footer-bar {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background-color: #000;
+      color: white;
+      font-size: 14px;
+      text-align: center;
+      padding: 12px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Панель навигации -->
+  <div class="nav-bar">
+    <a href="main.html" class="nav-button">Главная</a>
+    <a href="teamH.html" class="nav-button">Наша команда</a>
+    <a href="events.html" class="nav-button">Мероприятия</a>
+  </div>
+
+  <div class="fade-in">
+    <img src="ava2.jpg" alt="Фото профиля" class="profile-photo" />
+    <h1 class="title">Социальные сети</h1>
+    <a href="https://t.me/The_future_president2098" target="_blank" class="telegram-button">Перейти в Telegram</a>
+  </div>
+
+  <div class="footer-bar">
+    #Дверь в открытое будущее для всех
+  </div>
+
+</body>
+</html>

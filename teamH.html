@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>#Команда</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #a37854;
+      font-family: 'Segoe UI', sans-serif;
+      overflow-x: hidden;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .nav-buttons {
+      margin: 20px;
+      display: flex;
+      gap: 16px;
+    }
+
+    .nav-button {
+      background-color: #ffffff;
+      color: #a37854;
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 16px;
+      font-weight: bold;
+      font-size: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .nav-button:hover {
+      background-color: #a37854;
+      color: #ffffff;
+    }
+
+    .fade-in {
+      padding: 40px 20px 60px;
+      text-align: center;
+    }
+
+    .header {
+      font-size: 48px;
+      color: #333;
+      margin-bottom: 60px;
+    }
+
+    .candidate {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 40px;
+      margin: 0 auto 60px;
+      max-width: 1140px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    .candidate img {
+      display: block;
+      margin: 0 auto 30px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .candidate h2 {
+      text-align: center;
+      color: #333;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .candidate p {
+      font-size: 20px;
+      line-height: 1.8;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .team-grid.bottom {
+      row-gap: 100px;
+      margin-top: 60px;
+    }
+
+    .member {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .member:hover {
+      transform: translateY(-5px);
+    }
+
+    .member img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .member h2 {
+      font-size: 22px;
+      color: #000000;
+      margin: 15px 0 10px;
+    }
+
+    .member span {
+      font-size: 18px;
+      color: #555;
+    }
+
+    footer {
+      width: 100%;
+      background-color: #000000;
+      color: #ffffff;
+      text-align: center;
+      padding: 30px 0;
+      font-size: 24px;
+      margin-top: 80px;
+    }
+
+    @media (max-width: 768px) {
+      .nav-buttons {
+        flex-direction: column;
+        gap: 12px;
+        margin: 20px;
+      }
+
+      .nav-button {
+        font-size: 18px;
+        padding: 14px 28px;
+      }
+
+      .fade-in {
+        padding-top: 20px;
+      }
+
+      .header {
+        font-size: 36px;
+        margin-bottom: 40px;
+      }
+
+      .candidate {
+        padding: 20px;
+      }
+
+      .candidate img {
+        width: 200px;
+        height: 200px;
+      }
+
+      .candidate h2 {
+        font-size: 22px;
+        margin-bottom: 20px;
+      }
+
+      .candidate p {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .team-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .member img {
+        width: 140px;
+        height: 140px;
+      }
+
+      .member h2 {
+        font-size: 20px;
+      }
+
+      .member span {
+        font-size: 16px;
+      }
+
+      footer {
+        font-size: 18px;
+        padding: 20px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Кнопки навигации -->
+  <div class="nav-buttons">
+    <a href="main.html" class="nav-button">Главная</a>
+    <a href="socialH.html" class="nav-button">Наша команда</a>
+    <a href="events.html" class="nav-button">Мероприятия</a>
+  </div>
+
+  <div class="fade-in">
+    <h1 class="header">НАША КОМАНДА</h1>
+
+    <div class="candidate">
+      <img src="5.jpg" alt="Комаров Иван" />
+      <h2>Кандидат в президенты школы: Комаров Иван, 10 «А» класс</h2>
+      <p>Я выдвигаю свою кандидатуру на пост президента школы. Для меня эта роль — возможность реализовать конкретные инициативы для улучшения школьной жизни.</p>
+      <p><strong>О себе:</strong><br>· Спортсмен (баскетбол), ценю командную работу<br>· Обладаю лидерскими качествами<br>· Открыт для диалога и конструктивных предложений</p>
+      <p><strong>Моя цель:</strong><br>Создать комфортную среду, где будет интересно учиться, творить и развиваться. Предлагаю четкий план действий, который мы сможем реализовать вместе.</p>
+      <p><strong>Ваша поддержка — это возможность превратить идеи в реальные дела!</strong></p>
+    </div>
+
+    <div class="team-grid">
+      <div class="member">
+        <img src="4.jpg" alt="Лозицкая Анастасия" />
+        <h2>Лозицкая Анастасия</h2>
+        <span>Руководитель кибеспортивного направления и спортивных турниров</span>
+      </div>
+      <div class="member">
+        <img src="3.jpg" alt="Рахматуллина Алиса" />
+        <h2>Рахматуллина Алиса</h2>
+        <span>Веб-дизайнер и технический продюсер, отвечает за медиа сферу и технические вопросы</span>
+      </div>
+    </div>
+
+    <div class="team-grid bottom">
+      <div class="member">
+        <img src="2.jpg" alt="Массух Марсель" />
+        <h2>Массух Марсель</h2>
+        <span>Душа команды, помощник в создании интересного досуга, собиратель идей и просьб от учеников нашей школы</span>
+      </div>
+      <div class="member">
+        <img src="1.jpg" alt="Перепечина Дарья" />
+        <h2>Перепечина Дарья</h2>
+        <span>Бывший президент главного здания, идеолог и ответственная за проведение всех мероприятий</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>#Дверь в открытое будущее для всех</p>
+  </footer>
+
+</body>
+</html>
